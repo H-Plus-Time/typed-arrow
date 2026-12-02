@@ -208,7 +208,7 @@ fn impl_union(input: &DeriveInput) -> syn::Result<proc_macro2::TokenStream> {
                 ::std::sync::Arc::new(u)
             }
 
-            typed_arrow::__arrow59_only! {
+            typed_arrow::__arrow59_minimum! {
                 fn finish_preserve_values(&mut self) -> typed_arrow::arrow_array::ArrayRef {
                     // Finish children in insertion order and reset builders
                     let children: ::std::vec::Vec<typed_arrow::arrow_array::ArrayRef> = vec![
@@ -349,7 +349,7 @@ fn impl_union(input: &DeriveInput) -> syn::Result<proc_macro2::TokenStream> {
                 ::std::sync::Arc::new(u)
             }
 
-            typed_arrow::__arrow59_only! {
+            typed_arrow::__arrow59_minimum! {
                 fn finish_preserve_values(&mut self) -> typed_arrow::arrow_array::ArrayRef {
                     let children: ::std::vec::Vec<typed_arrow::arrow_array::ArrayRef> = vec![
                         #( #children_preserve ),*
